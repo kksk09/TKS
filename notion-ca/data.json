@@ -51,6 +51,20 @@
     "url": "https://app.notion.com/p/414770a5c90b80c7aa64d4a40824a2a3"
   },
   {
+    "id": "428770a5-c90b-80b8-b0b8-f83b8ffc768c",
+    "title": "SPR ",
+    "date": "2026-12-10",
+    "end": null,
+    "note": "",
+    "employees": [
+      "EAK",
+      "LOVE"
+    ],
+    "employeesText": "EAK, LOVE",
+    "last_edited": "2026-11-30T08:29:00.000Z",
+    "url": "https://app.notion.com/p/SPR-428770a5c90b80b8b0b8f83b8ffc768c"
+  },
+  {
     "id": "317770a5-c90b-803d-a72c-f1c850dac5c1",
     "title": "วันหยุดConstitution Day ",
     "date": "2026-12-10",
@@ -63,18 +77,33 @@
   },
   {
     "id": "425770a5-c90b-80ae-8991-e392a9494300",
-    "title": "14.00 PM. Visit at Calbee",
+    "title": "Calbee",
     "date": "2026-12-08",
     "end": null,
-    "note": "",
+    "note": "14.00 PM. Meeting at Calbee Tanawat",
     "employees": [
       "Vin",
       "Sky",
       "Benz"
     ],
     "employeesText": "Vin, Sky, Benz",
-    "last_edited": "2026-11-27T04:08:00.000Z",
-    "url": "https://app.notion.com/p/14-00-PM-Visit-at-Calbee-425770a5c90b80ae8991e392a9494300"
+    "last_edited": "2026-11-30T07:36:00.000Z",
+    "url": "https://app.notion.com/p/Calbee-425770a5c90b80ae8991e392a9494300"
+  },
+  {
+    "id": "428770a5-c90b-8094-a351-c1f5cc3306d2",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-07",
+    "end": null,
+    "note": "Test โหลดแป้งเข้าไซโล",
+    "employees": [
+      "Nok",
+      "Daw",
+      "Moo"
+    ],
+    "employeesText": "Nok, Daw, Moo",
+    "last_edited": "2026-11-30T07:31:00.000Z",
+    "url": "https://app.notion.com/p/CPF-428770a5c90b8094a351c1f5cc3306d2"
   },
   {
     "id": "317770a5-c90b-8045-b5f3-ef0e44259a6f",
@@ -86,6 +115,46 @@
     "employeesText": "",
     "last_edited": "2026-03-02T04:31:00.000Z",
     "url": "https://app.notion.com/p/Father-s-Day-317770a5c90b8045b5f3ef0e44259a6f"
+  },
+  {
+    "id": "428770a5-c90b-80b7-a03c-f6e7780bb0b6",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-06",
+    "end": null,
+    "note": "Flush ไซโล ท่อ",
+    "employees": [
+      "Nok",
+      "Daw"
+    ],
+    "employeesText": "Nok, Daw",
+    "last_edited": "2026-11-30T07:31:00.000Z",
+    "url": "https://app.notion.com/p/CPF-428770a5c90b80b7a03cf6e7780bb0b6"
+  },
+  {
+    "id": "428770a5-c90b-8015-89d6-ce0ec9edb3dc",
+    "title": "ไม่มีชื่อ",
+    "date": "2026-12-04",
+    "end": null,
+    "note": "",
+    "employees": [],
+    "employeesText": "",
+    "last_edited": "2026-11-30T08:33:00.000Z",
+    "url": "https://app.notion.com/p/428770a5c90b801589d6ce0ec9edb3dc"
+  },
+  {
+    "id": "428770a5-c90b-80f8-8c4c-d673422742b0",
+    "title": "10:00 a.m. Meeting at Calbee Tanawat",
+    "date": "2026-12-04",
+    "end": null,
+    "note": "",
+    "employees": [
+      "THEP",
+      "Sky",
+      "Benz"
+    ],
+    "employeesText": "THEP, Sky, Benz",
+    "last_edited": "2026-11-30T07:35:00.000Z",
+    "url": "https://app.notion.com/p/10-00-a-m-Meeting-at-Calbee-Tanawat-428770a5c90b80f88c4cd673422742b0"
   },
   {
     "id": "425770a5-c90b-8077-ae96-eaaa685b059b",
@@ -149,28 +218,28 @@
     "title": "CPFฉะเชิงเทรา",
     "date": "2026-12-01",
     "end": null,
-    "note": "",
+    "note": "CPF ฉะเชิงเทรา ประชุมโปรแกรม",
     "employees": [
       "Daw",
       "KO"
     ],
     "employeesText": "Daw, KO",
-    "last_edited": "2026-11-28T16:28:00.000Z",
+    "last_edited": "2026-11-29T09:12:00.000Z",
     "url": "https://app.notion.com/p/CPF-426770a5c90b8052ae9dc755fd21daf6"
   },
   {
     "id": "425770a5-c90b-80da-9000-e074d9d24a94",
-    "title": "10 AM Vita จำกัด บางปู",
+    "title": " Vita จำกัด บางปู",
     "date": "2026-12-01",
     "end": null,
-    "note": "",
+    "note": "visit 10 AM",
     "employees": [
       "Sky",
       "Game"
     ],
     "employeesText": "Sky, Game",
-    "last_edited": "2026-11-27T04:03:00.000Z",
-    "url": "https://app.notion.com/p/10-AM-Vita-425770a5c90b80da9000e074d9d24a94"
+    "last_edited": "2026-11-30T02:48:00.000Z",
+    "url": "https://app.notion.com/p/Vita-425770a5c90b80da9000e074d9d24a94"
   },
   {
     "id": "425770a5-c90b-808e-b2e0-dba179bf4a26",
@@ -187,30 +256,46 @@
     "url": "https://app.notion.com/p/Office-425770a5c90b808eb2e0dba179bf4a26"
   },
   {
-    "id": "424770a5-c90b-80f0-bfb0-d40eab8cb201",
-    "title": "CPF ฉะเชิงเทรา ประชุมโปรแกรม",
-    "date": "2026-12-01",
-    "end": null,
-    "note": "",
-    "employees": [],
-    "employeesText": "",
-    "last_edited": "2026-11-26T12:54:00.000Z",
-    "url": "https://app.notion.com/p/CPF-424770a5c90b80f0bfb0d40eab8cb201"
-  },
-  {
     "id": "424770a5-c90b-8039-a11e-c4110eec8dd1",
-    "title": "JDE Coffee 11.00",
+    "title": "JDE Coffee",
     "date": "2026-12-01",
     "end": null,
-    "note": "",
+    "note": "visit  11.00",
     "employees": [
       "AA",
       "Nok",
       "Vin"
     ],
     "employeesText": "AA, Nok, Vin",
-    "last_edited": "2026-11-26T12:52:00.000Z",
-    "url": "https://app.notion.com/p/JDE-Coffee-11-00-424770a5c90b8039a11ec4110eec8dd1"
+    "last_edited": "2026-11-30T02:48:00.000Z",
+    "url": "https://app.notion.com/p/JDE-Coffee-424770a5c90b8039a11ec4110eec8dd1"
+  },
+  {
+    "id": "428770a5-c90b-801f-8c25-f7a9e310ed8e",
+    "title": "ลาป่วย",
+    "date": "2026-11-30",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Benz"
+    ],
+    "employeesText": "Benz",
+    "last_edited": "2026-11-30T02:47:00.000Z",
+    "url": "https://app.notion.com/p/428770a5c90b801f8c25f7a9e310ed8e"
+  },
+  {
+    "id": "428770a5-c90b-800b-b588-dd2d8029b4b5",
+    "title": "บริษัท ซันโกะ ",
+    "date": "2026-11-30",
+    "end": null,
+    "note": "11.00 A.M.",
+    "employees": [
+      "AA",
+      "Tip"
+    ],
+    "employeesText": "AA, Tip",
+    "last_edited": "2026-11-30T02:16:00.000Z",
+    "url": "https://app.notion.com/p/428770a5c90b800bb588dd2d8029b4b5"
   },
   {
     "id": "426770a5-c90b-80bc-b144-c68557e86598",
@@ -219,23 +304,25 @@
     "end": null,
     "note": "",
     "employees": [
-      "Daw"
+      "Daw",
+      "Nok",
+      "LOVE"
     ],
-    "employeesText": "Daw",
-    "last_edited": "2026-11-28T16:28:00.000Z",
+    "employeesText": "Daw, Nok, LOVE",
+    "last_edited": "2026-11-30T02:05:00.000Z",
     "url": "https://app.notion.com/p/CPF-426770a5c90b80bcb144c68557e86598"
   },
   {
     "id": "425770a5-c90b-80c2-9554-c1e2af0d44c9",
-    "title": "Eletrolux ติดตั้ง",
+    "title": "Eletrolux ",
     "date": "2026-11-30",
     "end": "2026-12-05",
-    "note": "",
+    "note": "ติดตั้ง",
     "employees": [
       "EAK"
     ],
     "employeesText": "EAK",
-    "last_edited": "2026-11-28T00:01:00.000Z",
+    "last_edited": "2026-11-29T09:17:00.000Z",
     "url": "https://app.notion.com/p/Eletrolux-425770a5c90b80c29554c1e2af0d44c9"
   },
   {
@@ -284,16 +371,16 @@
   },
   {
     "id": "419770a5-c90b-803a-bd87-ef4d9a0e4000",
-    "title": "ลากิจ  แต่รับงาน Online ภรรยาเกิด วันเวลา ตามBoss อาจเปลี่ยนแปลง",
+    "title": "ลากิจ  ",
     "date": "2026-11-30",
     "end": "2026-12-02",
-    "note": "",
+    "note": "แต่รับงาน Online ภรรยาเกิด วันเวลา ตามBoss อาจเปลี่ยนแปลง",
     "employees": [
       "Moo"
     ],
     "employeesText": "Moo",
-    "last_edited": "2026-11-15T06:41:00.000Z",
-    "url": "https://app.notion.com/p/Online-Boss-419770a5c90b803abd87ef4d9a0e4000"
+    "last_edited": "2026-11-29T09:16:00.000Z",
+    "url": "https://app.notion.com/p/419770a5c90b803abd87ef4d9a0e4000"
   },
   {
     "id": "424770a5-c90b-8043-b90e-eb4c268821ca",
@@ -321,7 +408,7 @@
       "MOO"
     ],
     "employeesText": "Moo, EAK, MOO",
-    "last_edited": "2026-11-23T12:52:00.000Z",
+    "last_edited": "2026-11-29T16:09:00.000Z",
     "url": "https://app.notion.com/p/Glico-cooling-415770a5c90b8025beb7cf1a80e41e62"
   },
   {
