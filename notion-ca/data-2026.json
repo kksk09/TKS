@@ -51,6 +51,19 @@
     "url": "https://app.notion.com/p/414770a5c90b80c7aa64d4a40824a2a3"
   },
   {
+    "id": "42a770a5-c90b-80ea-b14c-e714296c1cc6",
+    "title": "ลากิจ (กลับโคราช)",
+    "date": "2026-12-11",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Nack"
+    ],
+    "employeesText": "Nack",
+    "last_edited": "2026-12-02T09:30:00.000Z",
+    "url": "https://app.notion.com/p/42a770a5c90b80eab14ce714296c1cc6"
+  },
+  {
     "id": "428770a5-c90b-80b8-b0b8-f83b8ffc768c",
     "title": "SPR ",
     "date": "2026-12-11",
@@ -131,6 +144,20 @@
     "url": "https://app.notion.com/p/CPF-428770a5c90b80b7a03cf6e7780bb0b6"
   },
   {
+    "id": "42a770a5-c90b-80ae-8237-fef1f6ac9ff2",
+    "title": "Kato-san is visiting in Thailand",
+    "date": "2026-12-05",
+    "end": "2026-12-13",
+    "note": "",
+    "employees": [
+      "AA",
+      "Tip"
+    ],
+    "employeesText": "AA, Tip",
+    "last_edited": "2026-12-02T09:50:00.000Z",
+    "url": "https://app.notion.com/p/Kato-san-is-visiting-in-Thailand-42a770a5c90b80ae8237fef1f6ac9ff2"
+  },
+  {
     "id": "429770a5-c90b-80cb-9336-c6e9860e9756",
     "title": "ดานอน",
     "date": "2026-12-04",
@@ -147,18 +174,18 @@
   },
   {
     "id": "428770a5-c90b-80f8-8c4c-d673422742b0",
-    "title": "10:00 a.m. Meeting at Calbee Tanawat",
+    "title": "Calbee Tanawat",
     "date": "2026-12-04",
     "end": null,
-    "note": "",
+    "note": "10:00 a.m. Meeting at Calbee Tanawat",
     "employees": [
       "THEP",
       "Sky",
       "Benz"
     ],
     "employeesText": "THEP, Sky, Benz",
-    "last_edited": "2026-11-30T07:35:00.000Z",
-    "url": "https://app.notion.com/p/10-00-a-m-Meeting-at-Calbee-Tanawat-428770a5c90b80f88c4cd673422742b0"
+    "last_edited": "2026-12-02T06:21:00.000Z",
+    "url": "https://app.notion.com/p/Calbee-Tanawat-428770a5c90b80f88c4cd673422742b0"
   },
   {
     "id": "425770a5-c90b-8077-ae96-eaaa685b059b",
@@ -271,10 +298,11 @@
     "employees": [
       "Daw",
       "KO",
-      "Title"
+      "Title",
+      "Nok"
     ],
-    "employeesText": "Daw, KO, Title",
-    "last_edited": "2026-12-01T04:33:00.000Z",
+    "employeesText": "Daw, KO, Title, Nok",
+    "last_edited": "2026-12-02T03:34:00.000Z",
     "url": "https://app.notion.com/p/CPF-426770a5c90b8052ae9dc755fd21daf6"
   },
   {
@@ -490,6 +518,19 @@
     "employeesText": "Nok, Daw, Moo",
     "last_edited": "2026-11-27T16:03:00.000Z",
     "url": "https://app.notion.com/p/CPF-425770a5c90b80aa82c1f99e2f6835c0"
+  },
+  {
+    "id": "42a770a5-c90b-80f6-b8a2-f1f117b2538a",
+    "title": "PR Foodland ปากช่อง",
+    "date": "2026-11-27",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Nack"
+    ],
+    "employeesText": "Nack",
+    "last_edited": "2026-12-02T09:32:00.000Z",
+    "url": "https://app.notion.com/p/PR-Foodland-42a770a5c90b80f6b8a2f1f117b2538a"
   },
   {
     "id": "425770a5-c90b-800d-a997-d1f86ad785f8",
