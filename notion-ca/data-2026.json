@@ -51,6 +51,21 @@
     "url": "https://app.notion.com/p/414770a5c90b80c7aa64d4a40824a2a3"
   },
   {
+    "id": "42b770a5-c90b-80ff-adc7-cf5c56581553",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-15",
+    "end": null,
+    "note": "เริ่ม โหลดแป้ง Commissioning",
+    "employees": [
+      "Nok",
+      "Moo",
+      "Daw"
+    ],
+    "employeesText": "Nok, Moo, Daw",
+    "last_edited": "2026-12-03T06:31:00.000Z",
+    "url": "https://app.notion.com/p/CPF-42b770a5c90b80ffadc7cf5c56581553"
+  },
+  {
     "id": "42a770a5-c90b-80ea-b14c-e714296c1cc6",
     "title": "ลากิจ (กลับโคราช)",
     "date": "2026-12-11",
@@ -87,6 +102,34 @@
     "employeesText": "",
     "last_edited": "2026-03-02T04:31:00.000Z",
     "url": "https://app.notion.com/p/Constitution-Day-317770a5c90b803da72cf1c850dac5c1"
+  },
+  {
+    "id": "42b770a5-c90b-8085-8146-fe7e24745a2d",
+    "title": "Ingenium",
+    "date": "2026-12-09",
+    "end": null,
+    "note": "kick-off lotus bekery @Chonburi factory",
+    "employees": [
+      "Title"
+    ],
+    "employeesText": "Title",
+    "last_edited": "2026-12-03T09:51:00.000Z",
+    "url": "https://app.notion.com/p/Ingenium-42b770a5c90b80858146fe7e24745a2d"
+  },
+  {
+    "id": "42b770a5-c90b-80d3-80c7-cff5ecc38c38",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-08",
+    "end": null,
+    "note": "Flush ไซโล",
+    "employees": [
+      "Nok",
+      "Daw",
+      "Moo"
+    ],
+    "employeesText": "Nok, Daw, Moo",
+    "last_edited": "2026-12-03T06:29:00.000Z",
+    "url": "https://app.notion.com/p/CPF-42b770a5c90b80d380c7cff5ecc38c38"
   },
   {
     "id": "425770a5-c90b-80ae-8991-e392a9494300",
@@ -202,6 +245,21 @@
     "url": "https://app.notion.com/p/Office-425770a5c90b8077ae96eaaa685b059b"
   },
   {
+    "id": "3f7770a5-c90b-8007-94f1-cf8d966d51e2",
+    "title": "Mama ",
+    "date": "2026-12-04",
+    "end": null,
+    "note": "Meeting  09:00  โครงการสายพานรวมเลน",
+    "employees": [
+      "Game",
+      "Ice",
+      "Moo"
+    ],
+    "employeesText": "Game, Ice, Moo",
+    "last_edited": "2026-12-03T02:58:00.000Z",
+    "url": "https://app.notion.com/p/Mama-3f7770a5c90b800794f1cf8d966d51e2"
+  },
+  {
     "id": "429770a5-c90b-8010-bdc6-f60512de0846",
     "title": "Out of Office",
     "date": "2026-12-03",
@@ -228,21 +286,6 @@
     "employeesText": "Muk, Nack",
     "last_edited": "2026-11-27T02:30:00.000Z",
     "url": "https://app.notion.com/p/Office-425770a5c90b8004b47cffe6669c981c"
-  },
-  {
-    "id": "3f7770a5-c90b-8007-94f1-cf8d966d51e2",
-    "title": "Mama ",
-    "date": "2026-12-03",
-    "end": null,
-    "note": "Meeting  09:30  โครงการสายพานรวมเลน",
-    "employees": [
-      "Game",
-      "Ice",
-      "Moo"
-    ],
-    "employeesText": "Game, Ice, Moo",
-    "last_edited": "2026-11-03T04:18:00.000Z",
-    "url": "https://app.notion.com/p/Mama-3f7770a5c90b800794f1cf8d966d51e2"
   },
   {
     "id": "429770a5-c90b-8052-897c-cdad59fb07ce",
