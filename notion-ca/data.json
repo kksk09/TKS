@@ -66,16 +66,29 @@
     "url": "https://app.notion.com/p/CPF-42b770a5c90b80ffadc7cf5c56581553"
   },
   {
-    "id": "42a770a5-c90b-80ea-b14c-e714296c1cc6",
-    "title": "ลากิจ (กลับโคราช)",
+    "id": "42c770a5-c90b-8094-851f-f9fba7356620",
+    "title": "ลากิจ",
     "date": "2026-12-11",
     "end": null,
-    "note": "",
+    "note": "leave without pay",
+    "employees": [
+      "KO"
+    ],
+    "employeesText": "KO",
+    "last_edited": "2026-12-04T08:54:00.000Z",
+    "url": "https://app.notion.com/p/42c770a5c90b8094851ff9fba7356620"
+  },
+  {
+    "id": "42a770a5-c90b-80ea-b14c-e714296c1cc6",
+    "title": "ลากิจ",
+    "date": "2026-12-11",
+    "end": null,
+    "note": " (กลับโคราช)",
     "employees": [
       "Nack"
     ],
     "employeesText": "Nack",
-    "last_edited": "2026-12-02T09:30:00.000Z",
+    "last_edited": "2026-12-04T08:55:00.000Z",
     "url": "https://app.notion.com/p/42a770a5c90b80eab14ce714296c1cc6"
   },
   {
@@ -102,6 +115,30 @@
     "employeesText": "",
     "last_edited": "2026-03-02T04:31:00.000Z",
     "url": "https://app.notion.com/p/Constitution-Day-317770a5c90b803da72cf1c850dac5c1"
+  },
+  {
+    "id": "42c770a5-c90b-80df-a406-ca766aa72008",
+    "title": "ลากิจ",
+    "date": "2026-12-09",
+    "end": null,
+    "note": "leave without pay",
+    "employees": [
+      "KO"
+    ],
+    "employeesText": "KO",
+    "last_edited": "2026-12-04T08:54:00.000Z",
+    "url": "https://app.notion.com/p/42c770a5c90b80dfa406ca766aa72008"
+  },
+  {
+    "id": "42c770a5-c90b-800c-903c-f21e648d99ec",
+    "title": "office meeting",
+    "date": "2026-12-09",
+    "end": null,
+    "note": "ประชุมเรื่องการจองรถและบันทึกการใช้รถ ",
+    "employees": [],
+    "employeesText": "",
+    "last_edited": "2026-12-04T08:56:00.000Z",
+    "url": "https://app.notion.com/p/office-meeting-42c770a5c90b800c903cf21e648d99ec"
   },
   {
     "id": "42b770a5-c90b-8085-8146-fe7e24745a2d",
@@ -187,6 +224,17 @@
     "url": "https://app.notion.com/p/CPF-428770a5c90b80b7a03cf6e7780bb0b6"
   },
   {
+    "id": "42c770a5-c90b-803d-92f1-ffbc8b99f24c",
+    "title": "ไม่มีชื่อ",
+    "date": "2026-12-05",
+    "end": null,
+    "note": "",
+    "employees": [],
+    "employeesText": "",
+    "last_edited": "2026-12-04T12:52:00.000Z",
+    "url": "https://app.notion.com/p/42c770a5c90b803d92f1ffbc8b99f24c"
+  },
+  {
     "id": "42a770a5-c90b-80ae-8237-fef1f6ac9ff2",
     "title": "Kato-san is visiting in Thailand",
     "date": "2026-12-05",
@@ -199,6 +247,20 @@
     "employeesText": "AA, Tip",
     "last_edited": "2026-12-02T09:50:00.000Z",
     "url": "https://app.notion.com/p/Kato-san-is-visiting-in-Thailand-42a770a5c90b80ae8237fef1f6ac9ff2"
+  },
+  {
+    "id": "42c770a5-c90b-8087-bdcf-e57cbdf0889f",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-04",
+    "end": null,
+    "note": "ดูหน้างานติดตั้ง",
+    "employees": [
+      "Daw",
+      "Game"
+    ],
+    "employeesText": "Daw, Game",
+    "last_edited": "2026-12-04T03:09:00.000Z",
+    "url": "https://app.notion.com/p/CPF-42c770a5c90b8087bdcfe57cbdf0889f"
   },
   {
     "id": "429770a5-c90b-80cb-9336-c6e9860e9756",
@@ -258,6 +320,19 @@
     "employeesText": "Game, Ice, Moo",
     "last_edited": "2026-12-03T02:58:00.000Z",
     "url": "https://app.notion.com/p/Mama-3f7770a5c90b800794f1cf8d966d51e2"
+  },
+  {
+    "id": "42c770a5-c90b-80c0-9231-ddd7055bbf5f",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-03",
+    "end": null,
+    "note": "ดูหน้างานติดตั้ง",
+    "employees": [
+      "Daw"
+    ],
+    "employeesText": "Daw",
+    "last_edited": "2026-12-04T03:10:00.000Z",
+    "url": "https://app.notion.com/p/CPF-42c770a5c90b80c09231ddd7055bbf5f"
   },
   {
     "id": "429770a5-c90b-8010-bdc6-f60512de0846",
