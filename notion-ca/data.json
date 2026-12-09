@@ -11,6 +11,19 @@
     "url": "https://app.notion.com/p/New-Year-s-Eve-317770a5c90b808a9ff3eed9eac2913c"
   },
   {
+    "id": "431770a5-c90b-80d5-ae02-e98f0f29178e",
+    "title": "ลาพักร้อน",
+    "date": "2026-12-30",
+    "end": null,
+    "note": "",
+    "employees": [
+      "pub"
+    ],
+    "employeesText": "pub",
+    "last_edited": "2026-12-09T02:04:00.000Z",
+    "url": "https://app.notion.com/p/431770a5c90b80d5ae02e98f0f29178e"
+  },
+  {
     "id": "430770a5-c90b-8087-a650-c9779db930fe",
     "title": "ลาเดินทางกลับ CNX",
     "date": "2026-12-30",
@@ -22,6 +35,19 @@
     "employeesText": "Ice",
     "last_edited": "2026-12-08T08:04:00.000Z",
     "url": "https://app.notion.com/p/CNX-430770a5c90b8087a650c9779db930fe"
+  },
+  {
+    "id": "431770a5-c90b-8075-9344-d2aee3684176",
+    "title": "ลากิจ",
+    "date": "2026-12-28",
+    "end": "2026-12-29",
+    "note": "",
+    "employees": [
+      "pub"
+    ],
+    "employeesText": "pub",
+    "last_edited": "2026-12-09T02:04:00.000Z",
+    "url": "https://app.notion.com/p/431770a5c90b80759344d2aee3684176"
   },
   {
     "id": "430770a5-c90b-80f1-a357-df0e52a279de",
@@ -70,7 +96,7 @@
   },
   {
     "id": "3ce770a5-c90b-80b5-9018-f2daeeb71d98",
-    "title": "Christmas ",
+    "title": "Christmas ทำใจไปก่อนนะ",
     "date": "2026-12-25",
     "end": null,
     "note": "แลกของขวัญ @ All หาก ได้ยอด 100M จะย้ายไป outing ริมเล",
@@ -94,7 +120,7 @@
       "Moo"
     ],
     "employeesText": "Title, Nok, Ice, KO, AA, Game, Sky, Tip, pub, Daw, Nack, LOVE, Benz, EAK, Muk, TK, Moo",
-    "last_edited": "2026-11-16T05:05:00.000Z",
+    "last_edited": "2026-12-09T05:09:00.000Z",
     "url": "https://app.notion.com/p/Christmas-3ce770a5c90b80b59018f2daeeb71d98"
   },
   {
@@ -122,6 +148,30 @@
     "employeesText": "Nok, Moo, Daw",
     "last_edited": "2026-12-03T06:31:00.000Z",
     "url": "https://app.notion.com/p/CPF-42b770a5c90b80ffadc7cf5c56581553"
+  },
+  {
+    "id": "431770a5-c90b-807a-bef4-f13463333caf",
+    "title": "City Medical Supply",
+    "date": "2026-12-14",
+    "end": null,
+    "note": "Project : 10 pcs / 13:00 น. ",
+    "employees": [],
+    "employeesText": "",
+    "last_edited": "2026-12-09T08:54:00.000Z",
+    "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
+  },
+  {
+    "id": "431770a5-c90b-8000-8e2c-c5458e54f982",
+    "title": "ลาพักร้อน",
+    "date": "2026-12-11",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Benz"
+    ],
+    "employeesText": "Benz",
+    "last_edited": "2026-12-09T01:53:00.000Z",
+    "url": "https://app.notion.com/p/431770a5c90b80008e2cc5458e54f982"
   },
   {
     "id": "42d770a5-c90b-80f3-95bd-e30eeb245ea6",
@@ -254,17 +304,6 @@
     "url": "https://app.notion.com/p/42c770a5c90b80dfa406ca766aa72008"
   },
   {
-    "id": "42c770a5-c90b-800c-903c-f21e648d99ec",
-    "title": "office meeting",
-    "date": "2026-12-09",
-    "end": null,
-    "note": "ประชุมเรื่องการจองรถและบันทึกการใช้รถ ",
-    "employees": [],
-    "employeesText": "",
-    "last_edited": "2026-12-04T08:56:00.000Z",
-    "url": "https://app.notion.com/p/office-meeting-42c770a5c90b800c903cf21e648d99ec"
-  },
-  {
     "id": "42b770a5-c90b-8085-8146-fe7e24745a2d",
     "title": "Ingenium",
     "date": "2026-12-09",
@@ -276,6 +315,21 @@
     "employeesText": "Title",
     "last_edited": "2026-12-03T09:51:00.000Z",
     "url": "https://app.notion.com/p/Ingenium-42b770a5c90b80858146fe7e24745a2d"
+  },
+  {
+    "id": "431770a5-c90b-80e0-9eff-fa1d0a41fb8a",
+    "title": "Nutrix ",
+    "date": "2026-12-08",
+    "end": null,
+    "note": "วัดหน้างาน ไซโล ",
+    "employees": [
+      "Nok",
+      "Game",
+      "Daw"
+    ],
+    "employeesText": "Nok, Game, Daw",
+    "last_edited": "2026-12-09T05:07:00.000Z",
+    "url": "https://app.notion.com/p/Nutrix-431770a5c90b80e09efffa1d0a41fb8a"
   },
   {
     "id": "430770a5-c90b-8024-a129-e387dedbd733",
@@ -495,7 +549,7 @@
       "Benz"
     ],
     "employeesText": "THEP, Sky, Benz",
-    "last_edited": "2026-12-02T06:21:00.000Z",
+    "last_edited": "2026-12-09T04:59:00.000Z",
     "url": "https://app.notion.com/p/Calbee-Tanawat-428770a5c90b80f88c4cd673422742b0"
   },
   {
@@ -641,7 +695,7 @@
       "Benz"
     ],
     "employeesText": "Sky, Game, Benz",
-    "last_edited": "2026-12-01T02:18:00.000Z",
+    "last_edited": "2026-12-09T04:59:00.000Z",
     "url": "https://app.notion.com/p/Vita-425770a5c90b80da9000e074d9d24a94"
   },
   {
