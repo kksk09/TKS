@@ -96,7 +96,7 @@
   },
   {
     "id": "3ce770a5-c90b-80b5-9018-f2daeeb71d98",
-    "title": "Christmas ทำใจไปก่อนนะ",
+    "title": "Christmas ทำใจไปก่อนนะ = เศร้านะ",
     "date": "2026-12-25",
     "end": null,
     "note": "แลกของขวัญ @ All หาก ได้ยอด 100M จะย้ายไป outing ริมเล",
@@ -120,7 +120,7 @@
       "Moo"
     ],
     "employeesText": "Title, Nok, Ice, KO, AA, Game, Sky, Tip, pub, Daw, Nack, LOVE, Benz, EAK, Muk, TK, Moo",
-    "last_edited": "2026-12-09T05:09:00.000Z",
+    "last_edited": "2026-12-09T13:22:00.000Z",
     "url": "https://app.notion.com/p/Christmas-3ce770a5c90b80b59018f2daeeb71d98"
   },
   {
@@ -155,9 +155,12 @@
     "date": "2026-12-14",
     "end": null,
     "note": "Project : 10 pcs / 13:00 น. ",
-    "employees": [],
-    "employeesText": "",
-    "last_edited": "2026-12-09T08:54:00.000Z",
+    "employees": [
+      "Ice",
+      "THEP"
+    ],
+    "employeesText": "Ice, THEP",
+    "last_edited": "2026-12-09T13:22:00.000Z",
     "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
   },
   {
@@ -227,6 +230,35 @@
     "url": "https://app.notion.com/p/SPR-428770a5c90b80b8b0b8f83b8ffc768c"
   },
   {
+    "id": "432770a5-c90b-80a1-801c-d2f72234a839",
+    "title": "CPF flush วันแรก เจอคราบหยดน้ำ manhole โรตารี่วาล์ว ติด",
+    "date": "2026-12-10",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Daw",
+      "Moo",
+      "Nok"
+    ],
+    "employeesText": "Daw, Moo, Nok",
+    "last_edited": "2026-12-10T12:24:00.000Z",
+    "url": "https://app.notion.com/p/CPF-flush-manhole-432770a5c90b80a1801cd2f72234a839"
+  },
+  {
+    "id": "432770a5-c90b-8017-8b03-cd8d63689fbb",
+    "title": "โรงเบียร์ ซ่อมถังรั่ว +ซ่อมปั้มไม่ทำงาน ราคาวางบิล 21,000บาท",
+    "date": "2026-12-10",
+    "end": null,
+    "note": "",
+    "employees": [
+      "EAK",
+      "LOVE"
+    ],
+    "employeesText": "EAK, LOVE",
+    "last_edited": "2026-12-10T12:20:00.000Z",
+    "url": "https://app.notion.com/p/21-000-432770a5c90b80178b03cd8d63689fbb"
+  },
+  {
     "id": "430770a5-c90b-8026-af8d-f198dd9668bc",
     "title": "วางบิล ซีพี เมจิ สระบุรี",
     "date": "2026-12-10",
@@ -252,7 +284,7 @@
   },
   {
     "id": "430770a5-c90b-80bd-ac85-da764e8fa989",
-    "title": "Cpf ฉะเชิงเทรา",
+    "title": "CPF ลูกค้า เริ่มคิดถึง คิดถึงการปรับเงินแล้ว",
     "date": "2026-12-09",
     "end": null,
     "note": "",
@@ -261,8 +293,8 @@
       "Moo"
     ],
     "employeesText": "Daw, Moo",
-    "last_edited": "2026-12-08T11:07:00.000Z",
-    "url": "https://app.notion.com/p/Cpf-430770a5c90b80bdac85da764e8fa989"
+    "last_edited": "2026-12-09T12:46:00.000Z",
+    "url": "https://app.notion.com/p/CPF-430770a5c90b80bdac85da764e8fa989"
   },
   {
     "id": "430770a5-c90b-804a-a540-fda42d0ec941",
