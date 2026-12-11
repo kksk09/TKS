@@ -124,6 +124,49 @@
     "url": "https://app.notion.com/p/Christmas-3ce770a5c90b80b59018f2daeeb71d98"
   },
   {
+    "id": "433770a5-c90b-80c1-842a-e41e32bcf58d",
+    "title": "Office",
+    "date": "2026-12-18",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Muk",
+      "Nack"
+    ],
+    "employeesText": "Muk, Nack",
+    "last_edited": "2026-12-11T02:22:00.000Z",
+    "url": "https://app.notion.com/p/Office-433770a5c90b80c1842ae41e32bcf58d"
+  },
+  {
+    "id": "433770a5-c90b-80ae-90e2-cc47a15c9fc5",
+    "title": "CPRAM",
+    "date": "2026-12-17",
+    "end": null,
+    "note": "Meeting with K.Champ and K.Ruth",
+    "employees": [
+      "AA",
+      "Nok",
+      "Game"
+    ],
+    "employeesText": "AA, Nok, Game",
+    "last_edited": "2026-12-11T07:04:00.000Z",
+    "url": "https://app.notion.com/p/CPRAM-433770a5c90b80ae90e2cc47a15c9fc5"
+  },
+  {
+    "id": "433770a5-c90b-80c8-8d80-ffad94045fcb",
+    "title": "Office",
+    "date": "2026-12-17",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Muk",
+      "Nack"
+    ],
+    "employeesText": "Muk, Nack",
+    "last_edited": "2026-12-11T02:21:00.000Z",
+    "url": "https://app.notion.com/p/Office-433770a5c90b80c88d80ffad94045fcb"
+  },
+  {
     "id": "414770a5-c90b-80c7-aa64-d4a40824a2a3",
     "title": "วันหยุดราชการ น้อมอาลัยพระพันปีหลวง",
     "date": "2026-12-16",
@@ -133,6 +176,33 @@
     "employeesText": "",
     "last_edited": "2026-11-10T15:30:00.000Z",
     "url": "https://app.notion.com/p/414770a5c90b80c7aa64d4a40824a2a3"
+  },
+  {
+    "id": "433770a5-c90b-8033-8786-e84cb0588ea9",
+    "title": "European Snack",
+    "date": "2026-12-15",
+    "end": null,
+    "note": "Meeting at 10.00 A.M.",
+    "employees": [
+      "Tip"
+    ],
+    "employeesText": "Tip",
+    "last_edited": "2026-12-11T07:03:00.000Z",
+    "url": "https://app.notion.com/p/European-Snack-433770a5c90b80338786e84cb0588ea9"
+  },
+  {
+    "id": "433770a5-c90b-80c1-b167-d413bb53f4c4",
+    "title": "Office",
+    "date": "2026-12-15",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Muk",
+      "Nack"
+    ],
+    "employeesText": "Muk, Nack",
+    "last_edited": "2026-12-11T02:21:00.000Z",
+    "url": "https://app.notion.com/p/Office-433770a5c90b80c1b167d413bb53f4c4"
   },
   {
     "id": "42b770a5-c90b-80ff-adc7-cf5c56581553",
@@ -150,6 +220,33 @@
     "url": "https://app.notion.com/p/CPF-42b770a5c90b80ffadc7cf5c56581553"
   },
   {
+    "id": "433770a5-c90b-80de-b068-fe12691d83b9",
+    "title": "Electrolux ",
+    "date": "2026-12-14",
+    "end": null,
+    "note": "ตรวจเช็คLoadcell",
+    "employees": [
+      "EAK"
+    ],
+    "employeesText": "EAK",
+    "last_edited": "2026-12-11T13:41:00.000Z",
+    "url": "https://app.notion.com/p/Electrolux-433770a5c90b80deb068fe12691d83b9"
+  },
+  {
+    "id": "433770a5-c90b-80e9-b6c6-c985e34583d7",
+    "title": "Office",
+    "date": "2026-12-14",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Muk",
+      "Nack"
+    ],
+    "employeesText": "Muk, Nack",
+    "last_edited": "2026-12-11T02:21:00.000Z",
+    "url": "https://app.notion.com/p/Office-433770a5c90b80e9b6c6c985e34583d7"
+  },
+  {
     "id": "431770a5-c90b-807a-bef4-f13463333caf",
     "title": "City Medical Supply",
     "date": "2026-12-14",
@@ -162,6 +259,20 @@
     "employeesText": "Ice, THEP",
     "last_edited": "2026-12-09T13:22:00.000Z",
     "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
+  },
+  {
+    "id": "433770a5-c90b-8073-8ede-e4026ec54a29",
+    "title": "Cpf ฉะเชิงเทรา",
+    "date": "2026-12-11",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Daw",
+      "Game"
+    ],
+    "employeesText": "Daw, Game",
+    "last_edited": "2026-12-11T04:59:00.000Z",
+    "url": "https://app.notion.com/p/Cpf-433770a5c90b80738edee4026ec54a29"
   },
   {
     "id": "431770a5-c90b-8000-8e2c-c5458e54f982",
