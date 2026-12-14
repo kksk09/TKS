@@ -137,6 +137,35 @@
     "url": "https://app.notion.com/p/Christmas-3ce770a5c90b80b59018f2daeeb71d98"
   },
   {
+    "id": "431770a5-c90b-807a-bef4-f13463333caf",
+    "title": "City Medical Supply",
+    "date": "2026-12-21",
+    "end": null,
+    "note": "Project : 10 pcs / 13:00 น. ",
+    "employees": [
+      "Ice",
+      "THEP"
+    ],
+    "employeesText": "Ice, THEP",
+    "last_edited": "2026-12-14T02:12:00.000Z",
+    "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
+  },
+  {
+    "id": "436770a5-c90b-80f8-9272-cb2c2126e1d9",
+    "title": "CPF Commissioning",
+    "date": "2026-12-18",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Moo",
+      "Daw",
+      "Nok"
+    ],
+    "employeesText": "Moo, Daw, Nok",
+    "last_edited": "2026-12-14T09:11:00.000Z",
+    "url": "https://app.notion.com/p/CPF-Commissioning-436770a5c90b80f89272cb2c2126e1d9"
+  },
+  {
     "id": "433770a5-c90b-80c1-842a-e41e32bcf58d",
     "title": "Office",
     "date": "2026-12-18",
@@ -149,6 +178,19 @@
     "employeesText": "Muk, Nack",
     "last_edited": "2026-12-11T02:22:00.000Z",
     "url": "https://app.notion.com/p/Office-433770a5c90b80c1842ae41e32bcf58d"
+  },
+  {
+    "id": "436770a5-c90b-8055-98f5-e747f38ece21",
+    "title": "รับบอร์ด ที่ เทคนิค แคร์ 10 AM",
+    "date": "2026-12-17",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Sky"
+    ],
+    "employeesText": "Sky",
+    "last_edited": "2026-12-14T08:15:00.000Z",
+    "url": "https://app.notion.com/p/10-AM-436770a5c90b805598f5e747f38ece21"
   },
   {
     "id": "433770a5-c90b-80ae-90e2-cc47a15c9fc5",
@@ -180,6 +222,22 @@
     "url": "https://app.notion.com/p/Office-433770a5c90b80c88d80ffad94045fcb"
   },
   {
+    "id": "436770a5-c90b-80f1-9dd1-eddcaa7425c5",
+    "title": "CPF เรียกพบ คนที่ใหญ่สุดในไทยและคนคุมงานทั้งหมด",
+    "date": "2026-12-16",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Nok",
+      "Daw",
+      "Moo",
+      "Game"
+    ],
+    "employeesText": "Nok, Daw, Moo, Game",
+    "last_edited": "2026-12-14T09:09:00.000Z",
+    "url": "https://app.notion.com/p/CPF-436770a5c90b80f19dd1eddcaa7425c5"
+  },
+  {
     "id": "414770a5-c90b-80c7-aa64-d4a40824a2a3",
     "title": "วันหยุดราชการ น้อมอาลัยพระพันปีหลวง",
     "date": "2026-12-16",
@@ -191,16 +249,44 @@
     "url": "https://app.notion.com/p/414770a5c90b80c7aa64d4a40824a2a3"
   },
   {
+    "id": "436770a5-c90b-8084-963b-da2076cf0a70",
+    "title": "Danone",
+    "date": "2026-12-15",
+    "end": null,
+    "note": "on-site",
+    "employees": [
+      "Title",
+      "LOVE"
+    ],
+    "employeesText": "Title, LOVE",
+    "last_edited": "2026-12-14T10:26:00.000Z",
+    "url": "https://app.notion.com/p/Danone-436770a5c90b8084963bda2076cf0a70"
+  },
+  {
+    "id": "436770a5-c90b-80c8-8470-d78ed0528faa",
+    "title": "ลากิจ",
+    "date": "2026-12-15",
+    "end": null,
+    "note": "",
+    "employees": [
+      "pub"
+    ],
+    "employeesText": "pub",
+    "last_edited": "2026-12-14T10:26:00.000Z",
+    "url": "https://app.notion.com/p/436770a5c90b80c88470d78ed0528faa"
+  },
+  {
     "id": "433770a5-c90b-8033-8786-e84cb0588ea9",
     "title": "European Snack",
     "date": "2026-12-15",
     "end": null,
     "note": "Meeting at 10.00 A.M.",
     "employees": [
-      "Tip"
+      "Tip",
+      "Ice"
     ],
-    "employeesText": "Tip",
-    "last_edited": "2026-12-11T07:03:00.000Z",
+    "employeesText": "Tip, Ice",
+    "last_edited": "2026-12-14T02:43:00.000Z",
     "url": "https://app.notion.com/p/European-Snack-433770a5c90b80338786e84cb0588ea9"
   },
   {
@@ -226,11 +312,68 @@
     "employees": [
       "Nok",
       "Moo",
-      "Daw"
+      "Daw",
+      "Game"
     ],
-    "employeesText": "Nok, Moo, Daw",
-    "last_edited": "2026-12-03T06:31:00.000Z",
+    "employeesText": "Nok, Moo, Daw, Game",
+    "last_edited": "2026-12-14T09:08:00.000Z",
     "url": "https://app.notion.com/p/CPF-42b770a5c90b80ffadc7cf5c56581553"
+  },
+  {
+    "id": "436770a5-c90b-80b4-a22e-fac8d1eea3cb",
+    "title": "Danone",
+    "date": "2026-12-14",
+    "end": null,
+    "note": "",
+    "employees": [
+      "LOVE"
+    ],
+    "employeesText": "LOVE",
+    "last_edited": "2026-12-14T10:35:00.000Z",
+    "url": "https://app.notion.com/p/Danone-436770a5c90b80b4a22efac8d1eea3cb"
+  },
+  {
+    "id": "436770a5-c90b-80ca-84bc-f289133ceecd",
+    "title": "nestle purina",
+    "date": "2026-12-14",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Title"
+    ],
+    "employeesText": "Title",
+    "last_edited": "2026-12-14T10:27:00.000Z",
+    "url": "https://app.notion.com/p/nestle-purina-436770a5c90b80ca84bcf289133ceecd"
+  },
+  {
+    "id": "436770a5-c90b-8011-96e2-fce809e64b17",
+    "title": "F plus",
+    "date": "2026-12-14",
+    "end": null,
+    "note": "แก้ไขปัญหาไส้กรองตัน",
+    "employees": [
+      "pub",
+      "Benz"
+    ],
+    "employeesText": "pub, Benz",
+    "last_edited": "2026-12-14T04:14:00.000Z",
+    "url": "https://app.notion.com/p/F-plus-436770a5c90b801196e2fce809e64b17"
+  },
+  {
+    "id": "436770a5-c90b-809e-91d4-eccf2a7d7044",
+    "title": "Cpf ฉะเชิงเทรา",
+    "date": "2026-12-14",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Game",
+      "Daw",
+      "Nok",
+      "Moo"
+    ],
+    "employeesText": "Game, Daw, Nok, Moo",
+    "last_edited": "2026-12-14T04:13:00.000Z",
+    "url": "https://app.notion.com/p/Cpf-436770a5c90b809e91d4eccf2a7d7044"
   },
   {
     "id": "433770a5-c90b-80de-b068-fe12691d83b9",
@@ -260,18 +403,33 @@
     "url": "https://app.notion.com/p/Office-433770a5c90b80e9b6c6c985e34583d7"
   },
   {
-    "id": "431770a5-c90b-807a-bef4-f13463333caf",
-    "title": "City Medical Supply",
-    "date": "2026-12-14",
+    "id": "436770a5-c90b-80ac-9900-f28531d9f4c7",
+    "title": "Cpf ฉะเชิงเทรา",
+    "date": "2026-12-13",
     "end": null,
-    "note": "Project : 10 pcs / 13:00 น. ",
+    "note": "",
     "employees": [
-      "Ice",
-      "THEP"
+      "Nok",
+      "Daw",
+      "Moo"
     ],
-    "employeesText": "Ice, THEP",
-    "last_edited": "2026-12-09T13:22:00.000Z",
-    "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
+    "employeesText": "Nok, Daw, Moo",
+    "last_edited": "2026-12-14T02:33:00.000Z",
+    "url": "https://app.notion.com/p/Cpf-436770a5c90b80ac9900f28531d9f4c7"
+  },
+  {
+    "id": "436770a5-c90b-80b6-b50c-cd9c6856664b",
+    "title": "Cpf ฉะเชิงเทรา",
+    "date": "2026-12-12",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Daw",
+      "Nok"
+    ],
+    "employeesText": "Daw, Nok",
+    "last_edited": "2026-12-14T01:26:00.000Z",
+    "url": "https://app.notion.com/p/Cpf-436770a5c90b80b6b50ccd9c6856664b"
   },
   {
     "id": "433770a5-c90b-8073-8ede-e4026ec54a29",
