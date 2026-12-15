@@ -112,7 +112,7 @@
     "title": "Christmas ทำใจไปก่อนนะ = เศร้านะ",
     "date": "2026-12-25",
     "end": null,
-    "note": "แลกของขวัญ @ All หาก ได้ยอด 100M จะย้ายไป outing ริมเล",
+    "note": "แลกของขวัญ @ All หาก ได้ยอด 100M จะย้ายไป outing ริมเล ",
     "employees": [
       "Title",
       "Nok",
@@ -133,8 +133,34 @@
       "Moo"
     ],
     "employeesText": "Title, Nok, Ice, KO, AA, Game, Sky, Tip, pub, Daw, Nack, LOVE, Benz, EAK, Muk, TK, Moo",
-    "last_edited": "2026-12-09T13:22:00.000Z",
+    "last_edited": "2026-12-15T04:25:00.000Z",
     "url": "https://app.notion.com/p/Christmas-3ce770a5c90b80b59018f2daeeb71d98"
+  },
+  {
+    "id": "437770a5-c90b-80ad-b74c-fd179a498f84",
+    "title": "เช้า⇒ ออฟฟิศ     บ่าย⇒ รับเช็คธนาคารไทยพาณิชย์  ",
+    "date": "2026-12-23",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Nack"
+    ],
+    "employeesText": "Nack",
+    "last_edited": "2026-12-15T07:36:00.000Z",
+    "url": "https://app.notion.com/p/437770a5c90b80adb74cfd179a498f84"
+  },
+  {
+    "id": "437770a5-c90b-809a-92c5-d6424b6b7893",
+    "title": "บุญประเสริฐ",
+    "date": "2026-12-22",
+    "end": null,
+    "note": "",
+    "employees": [
+      "pub"
+    ],
+    "employeesText": "pub",
+    "last_edited": "2026-12-15T07:00:00.000Z",
+    "url": "https://app.notion.com/p/437770a5c90b809a92c5d6424b6b7893"
   },
   {
     "id": "431770a5-c90b-807a-bef4-f13463333caf",
@@ -149,6 +175,33 @@
     "employeesText": "Ice, THEP",
     "last_edited": "2026-12-14T02:12:00.000Z",
     "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
+  },
+  {
+    "id": "437770a5-c90b-8094-af60-e325a90d75da",
+    "title": "Dhawath technology system",
+    "date": "2026-12-18",
+    "end": null,
+    "note": "",
+    "employees": [
+      "AA",
+      "KO"
+    ],
+    "employeesText": "AA, KO",
+    "last_edited": "2026-12-15T11:09:00.000Z",
+    "url": "https://app.notion.com/p/Dhawath-technology-system-437770a5c90b8094af60e325a90d75da"
+  },
+  {
+    "id": "437770a5-c90b-806c-a2d6-ef176b04748b",
+    "title": "Cp Meiji ",
+    "date": "2026-12-18",
+    "end": null,
+    "note": "(ส่งสินค้าพร้อมวางบิล)",
+    "employees": [
+      "Benz"
+    ],
+    "employeesText": "Benz",
+    "last_edited": "2026-12-15T04:25:00.000Z",
+    "url": "https://app.notion.com/p/Cp-Meiji-437770a5c90b806ca2d6ef176b04748b"
   },
   {
     "id": "436770a5-c90b-80f8-9272-cb2c2126e1d9",
@@ -197,14 +250,14 @@
     "title": "CPRAM",
     "date": "2026-12-17",
     "end": null,
-    "note": "Meeting with K.Champ and K.Ruth",
+    "note": "Meeting with K.Champ and K.Ruth at 01.00 P.M.",
     "employees": [
       "AA",
       "Nok",
       "Game"
     ],
     "employeesText": "AA, Nok, Game",
-    "last_edited": "2026-12-11T07:04:00.000Z",
+    "last_edited": "2026-12-15T10:13:00.000Z",
     "url": "https://app.notion.com/p/CPRAM-433770a5c90b80ae90e2cc47a15c9fc5"
   },
   {
