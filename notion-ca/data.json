@@ -24,19 +24,6 @@
     "url": "https://app.notion.com/p/435770a5c90b8019a922f7f58e40e417"
   },
   {
-    "id": "431770a5-c90b-80d5-ae02-e98f0f29178e",
-    "title": "ลาพักร้อน",
-    "date": "2026-12-30",
-    "end": null,
-    "note": "",
-    "employees": [
-      "pub"
-    ],
-    "employeesText": "pub",
-    "last_edited": "2026-12-09T02:04:00.000Z",
-    "url": "https://app.notion.com/p/431770a5c90b80d5ae02e98f0f29178e"
-  },
-  {
     "id": "430770a5-c90b-8087-a650-c9779db930fe",
     "title": "ลาเดินทางกลับ CNX",
     "date": "2026-12-30",
@@ -50,17 +37,17 @@
     "url": "https://app.notion.com/p/CNX-430770a5c90b8087a650c9779db930fe"
   },
   {
-    "id": "431770a5-c90b-8075-9344-d2aee3684176",
-    "title": "ลากิจ",
+    "id": "43b770a5-c90b-80d8-a2b5-c8b40e456856",
+    "title": "ลาพักร้อน",
     "date": "2026-12-28",
-    "end": "2026-12-29",
+    "end": "2026-12-30",
     "note": "",
     "employees": [
-      "pub"
+      "Benz"
     ],
-    "employeesText": "pub",
-    "last_edited": "2026-12-09T02:04:00.000Z",
-    "url": "https://app.notion.com/p/431770a5c90b80759344d2aee3684176"
+    "employeesText": "Benz",
+    "last_edited": "2026-12-19T12:11:00.000Z",
+    "url": "https://app.notion.com/p/43b770a5c90b80d8a2b5c8b40e456856"
   },
   {
     "id": "430770a5-c90b-80f1-a357-df0e52a279de",
@@ -71,10 +58,11 @@
     "employees": [
       "Moo",
       "Nok",
-      "EAK"
+      "EAK",
+      "Sky"
     ],
-    "employeesText": "Moo, Nok, EAK",
-    "last_edited": "2026-12-08T04:44:00.000Z",
+    "employeesText": "Moo, Nok, EAK, Sky",
+    "last_edited": "2026-12-19T07:19:00.000Z",
     "url": "https://app.notion.com/p/PRF-PM-430770a5c90b80f1a357df0e52a279de"
   },
   {
@@ -86,10 +74,11 @@
     "employees": [
       "EAK",
       "Nok",
-      "Moo"
+      "Moo",
+      "Sky"
     ],
-    "employeesText": "EAK, Nok, Moo",
-    "last_edited": "2026-12-08T04:44:00.000Z",
+    "employeesText": "EAK, Nok, Moo, Sky",
+    "last_edited": "2026-12-19T07:19:00.000Z",
     "url": "https://app.notion.com/p/PRF-PM-430770a5c90b808e934cecf85fdc24e8"
   },
   {
@@ -115,25 +104,25 @@
     "employees": [
       "Moo",
       "Nok",
-      "EAK"
+      "EAK",
+      "Sky"
     ],
-    "employeesText": "Moo, Nok, EAK",
-    "last_edited": "2026-12-08T04:44:00.000Z",
+    "employeesText": "Moo, Nok, EAK, Sky",
+    "last_edited": "2026-12-19T07:19:00.000Z",
     "url": "https://app.notion.com/p/PRF-PM-430770a5c90b80288cf7c32bdfd653dc"
   },
   {
     "id": "3ce770a5-c90b-80b5-9018-f2daeeb71d98",
-    "title": "Christmas เลื้ยงส่ง  ",
+    "title": " เลี้ยงส่ง การทำงานวันสุดท้าย ",
     "date": "2026-12-25",
     "end": null,
     "note": "เลื้ยงส่ง  เบนซ์ ปั๊บ",
     "employees": [
-      "Title",
-      "Nok",
       "Ice",
+      "Title",
+      "Game",
       "KO",
       "AA",
-      "Game",
       "Sky",
       "Tip",
       "pub",
@@ -146,9 +135,9 @@
       "TK",
       "Moo"
     ],
-    "employeesText": "Title, Nok, Ice, KO, AA, Game, Sky, Tip, pub, Daw, Nack, LOVE, Benz, EAK, Muk, TK, Moo",
-    "last_edited": "2026-12-19T03:22:00.000Z",
-    "url": "https://app.notion.com/p/Christmas-3ce770a5c90b80b59018f2daeeb71d98"
+    "employeesText": "Ice, Title, Game, KO, AA, Sky, Tip, pub, Daw, Nack, LOVE, Benz, EAK, Muk, TK, Moo",
+    "last_edited": "2026-12-20T04:07:00.000Z",
+    "url": "https://app.notion.com/p/3ce770a5c90b80b59018f2daeeb71d98"
   },
   {
     "id": "43a770a5-c90b-80d7-a60d-f24b64ab916e",
@@ -176,6 +165,22 @@
     "employeesText": "Tip",
     "last_edited": "2026-12-17T04:16:00.000Z",
     "url": "https://app.notion.com/p/K-Tya-439770a5c90b806baea4df44489353c4"
+  },
+  {
+    "id": "43b770a5-c90b-8072-aa39-f27656f96513",
+    "title": "CPF ขอคุยกับท่าน GM",
+    "date": "2026-12-23",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Nok",
+      "Moo",
+      "Daw",
+      "Tip"
+    ],
+    "employeesText": "Nok, Moo, Daw, Tip",
+    "last_edited": "2026-12-19T07:19:00.000Z",
+    "url": "https://app.notion.com/p/CPF-GM-43b770a5c90b8072aa39f27656f96513"
   },
   {
     "id": "43a770a5-c90b-8096-8edc-c804b566ee96",
@@ -217,6 +222,21 @@
     "url": "https://app.notion.com/p/437770a5c90b80adb74cfd179a498f84"
   },
   {
+    "id": "43b770a5-c90b-8076-9779-c63c0d5e78f5",
+    "title": "CPF",
+    "date": "2026-12-22",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Daw",
+      "Moo",
+      "Game"
+    ],
+    "employeesText": "Daw, Moo, Game",
+    "last_edited": "2026-12-19T07:22:00.000Z",
+    "url": "https://app.notion.com/p/CPF-43b770a5c90b80769779c63c0d5e78f5"
+  },
+  {
     "id": "43a770a5-c90b-8024-88dd-f74238f5ed35",
     "title": "Office ",
     "date": "2026-12-22",
@@ -242,6 +262,21 @@
     "employeesText": "pub",
     "last_edited": "2026-12-15T07:00:00.000Z",
     "url": "https://app.notion.com/p/437770a5c90b809a92c5d6424b6b7893"
+  },
+  {
+    "id": "43b770a5-c90b-80e7-aaae-e0d1b3b56e7b",
+    "title": "CPF",
+    "date": "2026-12-21",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Game",
+      "Moo",
+      "Daw"
+    ],
+    "employeesText": "Game, Moo, Daw",
+    "last_edited": "2026-12-19T07:23:00.000Z",
+    "url": "https://app.notion.com/p/CPF-43b770a5c90b80e7aaaee0d1b3b56e7b"
   },
   {
     "id": "43a770a5-c90b-80b1-ba08-f801b58dbaa2",
@@ -284,6 +319,36 @@
     "employeesText": "Ice, THEP",
     "last_edited": "2026-12-14T02:12:00.000Z",
     "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
+  },
+  {
+    "id": "43b770a5-c90b-8016-8069-c7d8f2d1fa19",
+    "title": "CPF",
+    "date": "2026-12-20",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Nok",
+      "Moo",
+      "Daw"
+    ],
+    "employeesText": "Nok, Moo, Daw",
+    "last_edited": "2026-12-19T07:18:00.000Z",
+    "url": "https://app.notion.com/p/CPF-43b770a5c90b80168069c7d8f2d1fa19"
+  },
+  {
+    "id": "43b770a5-c90b-80aa-89ad-f901b951e7e9",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-19",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Nok",
+      "Daw",
+      "Moo"
+    ],
+    "employeesText": "Nok, Daw, Moo",
+    "last_edited": "2026-12-19T07:16:00.000Z",
+    "url": "https://app.notion.com/p/CPF-43b770a5c90b80aa89adf901b951e7e9"
   },
   {
     "id": "43a770a5-c90b-800a-9b31-cc2335fcbf34",
@@ -377,10 +442,11 @@
     "note": "",
     "employees": [
       "Daw",
-      "Moo"
+      "Moo",
+      "Nok"
     ],
-    "employeesText": "Daw, Moo",
-    "last_edited": "2026-12-16T15:16:00.000Z",
+    "employeesText": "Daw, Moo, Nok",
+    "last_edited": "2026-12-19T07:17:00.000Z",
     "url": "https://app.notion.com/p/Cpf-438770a5c90b805ba2eae82f92508c9c"
   },
   {
@@ -443,7 +509,7 @@
   },
   {
     "id": "436770a5-c90b-80f1-9dd1-eddcaa7425c5",
-    "title": "CPF เรียกพบ คนที่ใหญ่สุดในไทยและคนคุมงานทั้งหมด",
+    "title": "CPF ",
     "date": "2026-12-16",
     "end": null,
     "note": "",
@@ -454,7 +520,7 @@
       "Game"
     ],
     "employeesText": "Nok, Daw, Moo, Game",
-    "last_edited": "2026-12-14T09:09:00.000Z",
+    "last_edited": "2026-12-19T12:01:00.000Z",
     "url": "https://app.notion.com/p/CPF-436770a5c90b80f19dd1eddcaa7425c5"
   },
   {
