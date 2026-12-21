@@ -50,6 +50,20 @@
     "url": "https://app.notion.com/p/43b770a5c90b80d8a2b5c8b40e456856"
   },
   {
+    "id": "431770a5-c90b-807a-bef4-f13463333caf",
+    "title": "City Medical Supply",
+    "date": "2026-12-28",
+    "end": null,
+    "note": "Project : 10 pcs / 13:00 น. ",
+    "employees": [
+      "Ice",
+      "THEP"
+    ],
+    "employeesText": "Ice, THEP",
+    "last_edited": "2026-12-20T07:10:00.000Z",
+    "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
+  },
+  {
     "id": "430770a5-c90b-80f1-a357-df0e52a279de",
     "title": "PRF PM",
     "date": "2026-12-27",
@@ -300,25 +314,13 @@
     "note": "check line at 10.00 a.m.",
     "employees": [
       "Tip",
-      "Nok"
-    ],
-    "employeesText": "Tip, Nok",
-    "last_edited": "2026-12-19T03:22:00.000Z",
-    "url": "https://app.notion.com/p/European-Snack-439770a5c90b80af8981c5987e71ad4d"
-  },
-  {
-    "id": "431770a5-c90b-807a-bef4-f13463333caf",
-    "title": "City Medical Supply",
-    "date": "2026-12-21",
-    "end": null,
-    "note": "Project : 10 pcs / 13:00 น. ",
-    "employees": [
+      "Nok",
       "Ice",
-      "THEP"
+      "EAK"
     ],
-    "employeesText": "Ice, THEP",
-    "last_edited": "2026-12-14T02:12:00.000Z",
-    "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
+    "employeesText": "Tip, Nok, Ice, EAK",
+    "last_edited": "2026-12-20T07:11:00.000Z",
+    "url": "https://app.notion.com/p/European-Snack-439770a5c90b80af8981c5987e71ad4d"
   },
   {
     "id": "43b770a5-c90b-8016-8069-c7d8f2d1fa19",
@@ -3706,7 +3708,7 @@
       "Ice"
     ],
     "employeesText": "AA, THEP, Ice",
-    "last_edited": "2026-10-19T10:49:00.000Z",
+    "last_edited": "2026-12-20T07:10:00.000Z",
     "url": "https://app.notion.com/p/City-Medical-Supply-3f4770a5c90b80be851af4bb71f3270e"
   },
   {
