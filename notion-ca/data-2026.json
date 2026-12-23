@@ -184,27 +184,28 @@
     "title": " เลี้ยงส่ง การทำงานวันสุดท้าย ",
     "date": "2026-12-24",
     "end": null,
-    "note": "เลื้ยงส่ง  เบนซ์ ปั๊บ",
+    "note": "เลื้ยงส่ง  เบนซ์  ปั๊บ 18:00 - 00:00 น.  ( T_T)",
     "employees": [
+      "Benz",
       "Ice",
+      "pub",
+      "Tip",
       "Title",
       "Game",
       "KO",
       "AA",
       "Sky",
-      "Tip",
-      "pub",
       "Daw",
       "Nack",
       "LOVE",
-      "Benz",
       "EAK",
       "Muk",
       "TK",
-      "Moo"
+      "Moo",
+      "THEP"
     ],
-    "employeesText": "Ice, Title, Game, KO, AA, Sky, Tip, pub, Daw, Nack, LOVE, Benz, EAK, Muk, TK, Moo",
-    "last_edited": "2026-12-21T11:44:00.000Z",
+    "employeesText": "Benz, Ice, pub, Tip, Title, Game, KO, AA, Sky, Daw, Nack, LOVE, EAK, Muk, TK, Moo, THEP",
+    "last_edited": "2026-12-22T23:46:00.000Z",
     "url": "https://app.notion.com/p/3ce770a5c90b80b59018f2daeeb71d98"
   },
   {
@@ -235,7 +236,7 @@
   },
   {
     "id": "43b770a5-c90b-8072-aa39-f27656f96513",
-    "title": "CPF ขอคุยกับท่าน GM",
+    "title": "CPF ฉะเชิงเทรา",
     "date": "2026-12-23",
     "end": null,
     "note": "",
@@ -243,23 +244,23 @@
       "Nok",
       "Moo",
       "Daw",
-      "Tip"
+      "Game"
     ],
-    "employeesText": "Nok, Moo, Daw, Tip",
-    "last_edited": "2026-12-19T07:19:00.000Z",
-    "url": "https://app.notion.com/p/CPF-GM-43b770a5c90b8072aa39f27656f96513"
+    "employeesText": "Nok, Moo, Daw, Game",
+    "last_edited": "2026-12-23T06:23:00.000Z",
+    "url": "https://app.notion.com/p/CPF-43b770a5c90b8072aa39f27656f96513"
   },
   {
     "id": "43a770a5-c90b-8096-8edc-c804b566ee96",
-    "title": "Office",
+    "title": "Office ",
     "date": "2026-12-23",
     "end": null,
-    "note": "",
+    "note": "in the morning",
     "employees": [
       "Muk"
     ],
     "employeesText": "Muk",
-    "last_edited": "2026-12-18T04:39:00.000Z",
+    "last_edited": "2026-12-23T01:57:00.000Z",
     "url": "https://app.notion.com/p/Office-43a770a5c90b80968edcc804b566ee96"
   },
   {
@@ -269,11 +270,11 @@
     "end": null,
     "note": "at Suvarnabhumi Airport Cargo Clearance Custom Office 01.30 P.M.-03.00 P.M.",
     "employees": [
-      "Tip",
-      "Muk"
+      "Muk",
+      "AA"
     ],
-    "employeesText": "Tip, Muk",
-    "last_edited": "2026-12-22T04:22:00.000Z",
+    "employeesText": "Muk, AA",
+    "last_edited": "2026-12-22T10:22:00.000Z",
     "url": "https://app.notion.com/p/FedEx-PPLESS-439770a5c90b80f392bcd1f444726390"
   },
   {
