@@ -37,6 +37,20 @@
     "url": "https://app.notion.com/p/CNX-430770a5c90b8087a650c9779db930fe"
   },
   {
+    "id": "440770a5-c90b-8031-ac86-d0ea0065beb5",
+    "title": "Lotus",
+    "date": "2026-12-29",
+    "end": null,
+    "note": "PLANT 2 Installation Service RFQ",
+    "employees": [
+      "Title",
+      "LOVE"
+    ],
+    "employeesText": "Title, LOVE",
+    "last_edited": "2026-12-24T04:19:00.000Z",
+    "url": "https://app.notion.com/p/Lotus-440770a5c90b8031ac86d0ea0065beb5"
+  },
+  {
     "id": "43b770a5-c90b-80d8-a2b5-c8b40e456856",
     "title": "ลาพักร้อน",
     "date": "2026-12-28",
@@ -64,6 +78,19 @@
     "url": "https://app.notion.com/p/City-Medical-Supply-431770a5c90b807abef4f13463333caf"
   },
   {
+    "id": "440770a5-c90b-8096-b3a1-ce30557d99c2",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-27",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Daw"
+    ],
+    "employeesText": "Daw",
+    "last_edited": "2026-12-24T05:11:00.000Z",
+    "url": "https://app.notion.com/p/CPF-440770a5c90b8096b3a1ce30557d99c2"
+  },
+  {
     "id": "430770a5-c90b-80f1-a357-df0e52a279de",
     "title": "PRF PM",
     "date": "2026-12-27",
@@ -80,6 +107,20 @@
     "url": "https://app.notion.com/p/PRF-PM-430770a5c90b80f1a357df0e52a279de"
   },
   {
+    "id": "440770a5-c90b-8044-8323-c28a8dd7bbdc",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-26",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Game",
+      "Daw"
+    ],
+    "employeesText": "Game, Daw",
+    "last_edited": "2026-12-24T05:11:00.000Z",
+    "url": "https://app.notion.com/p/CPF-440770a5c90b80448323c28a8dd7bbdc"
+  },
+  {
     "id": "430770a5-c90b-808e-934c-ecf85fdc24e8",
     "title": "PRF PM",
     "date": "2026-12-26",
@@ -94,6 +135,33 @@
     "employeesText": "EAK, Nok, Moo, Sky",
     "last_edited": "2026-12-19T07:19:00.000Z",
     "url": "https://app.notion.com/p/PRF-PM-430770a5c90b808e934cecf85fdc24e8"
+  },
+  {
+    "id": "440770a5-c90b-803d-9bc7-dd279770736d",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-25",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Daw",
+      "Game"
+    ],
+    "employeesText": "Daw, Game",
+    "last_edited": "2026-12-24T05:11:00.000Z",
+    "url": "https://app.notion.com/p/CPF-440770a5c90b803d9bc7dd279770736d"
+  },
+  {
+    "id": "440770a5-c90b-80b0-ad9f-ca93f99a89c1",
+    "title": "มาบตาพุด",
+    "date": "2026-12-25",
+    "end": null,
+    "note": "สำรวจหน้างาน",
+    "employees": [
+      "Title"
+    ],
+    "employeesText": "Title",
+    "last_edited": "2026-12-24T04:12:00.000Z",
+    "url": "https://app.notion.com/p/440770a5c90b80b0ad9fca93f99a89c1"
   },
   {
     "id": "43a770a5-c90b-8042-a6e9-f840fe29a65d",
@@ -126,6 +194,49 @@
     "url": "https://app.notion.com/p/PRF-PM-430770a5c90b80288cf7c32bdfd653dc"
   },
   {
+    "id": "440770a5-c90b-8045-af9f-eb495db24201",
+    "title": "CPF ฉะเชิงเทรา",
+    "date": "2026-12-24",
+    "end": null,
+    "note": "",
+    "employees": [
+      "Daw",
+      "Moo",
+      "Game"
+    ],
+    "employeesText": "Daw, Moo, Game",
+    "last_edited": "2026-12-24T05:10:00.000Z",
+    "url": "https://app.notion.com/p/CPF-440770a5c90b8045af9feb495db24201"
+  },
+  {
+    "id": "440770a5-c90b-80cf-96aa-caac0d9b3b83",
+    "title": "Danone",
+    "date": "2026-12-24",
+    "end": null,
+    "note": "",
+    "employees": [
+      "EAK",
+      "LOVE",
+      "Ice"
+    ],
+    "employeesText": "EAK, LOVE, Ice",
+    "last_edited": "2026-12-24T05:09:00.000Z",
+    "url": "https://app.notion.com/p/Danone-440770a5c90b80cf96aacaac0d9b3b83"
+  },
+  {
+    "id": "440770a5-c90b-8042-9d83-d8ce7d5483c2",
+    "title": "Lotus",
+    "date": "2026-12-24",
+    "end": null,
+    "note": "รับของ สำรวจหน้างาน",
+    "employees": [
+      "Title"
+    ],
+    "employeesText": "Title",
+    "last_edited": "2026-12-24T04:12:00.000Z",
+    "url": "https://app.notion.com/p/Lotus-440770a5c90b80429d83d8ce7d5483c2"
+  },
+  {
     "id": "43e770a5-c90b-8080-92a0-e00aa475e018",
     "title": "วางบิล กรุงไทยและกูลิโกะ และไปรับเอกสารที่ ไทยเพรซิเด้นท์ หนังสือหัก ณที่จ่าย",
     "date": "2026-12-24",
@@ -140,30 +251,16 @@
     "url": "https://app.notion.com/p/43e770a5c90b808092a0e00aa475e018"
   },
   {
-    "id": "43e770a5-c90b-8043-a78d-e6829ca49ed8",
-    "title": "ลาป่วย",
-    "date": "2026-12-24",
-    "end": null,
-    "note": "ไข้หวัดใหญ่",
-    "employees": [
-      "EAK"
-    ],
-    "employeesText": "EAK",
-    "last_edited": "2026-12-22T03:54:00.000Z",
-    "url": "https://app.notion.com/p/43e770a5c90b8043a78de6829ca49ed8"
-  },
-  {
     "id": "43a770a5-c90b-80d7-a60d-f24b64ab916e",
     "title": "Office",
     "date": "2026-12-24",
     "end": null,
     "note": "",
     "employees": [
-      "Muk",
-      "Nack"
+      "Muk"
     ],
-    "employeesText": "Muk, Nack",
-    "last_edited": "2026-12-18T04:39:00.000Z",
+    "employeesText": "Muk",
+    "last_edited": "2026-12-23T10:24:00.000Z",
     "url": "https://app.notion.com/p/Office-43a770a5c90b80d7a60df24b64ab916e"
   },
   {
