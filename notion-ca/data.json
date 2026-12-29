@@ -50,6 +50,32 @@
     "url": "https://app.notion.com/p/CNX-430770a5c90b8087a650c9779db930fe"
   },
   {
+    "id": "445770a5-c90b-808e-8220-c9fb6602ff05",
+    "title": "Manager Bangkok Bank ",
+    "date": "2026-12-29",
+    "end": null,
+    "note": "03.00 P.M @ TKS Office",
+    "employees": [
+      "AA"
+    ],
+    "employeesText": "AA",
+    "last_edited": "2026-12-29T04:00:00.000Z",
+    "url": "https://app.notion.com/p/Manager-Bangkok-Bank-445770a5c90b808e8220c9fb6602ff05"
+  },
+  {
+    "id": "445770a5-c90b-8078-9477-e96dc20c1910",
+    "title": "ดาว ลาป่วย",
+    "date": "2026-12-29",
+    "end": null,
+    "note": "ลาป่วย",
+    "employees": [
+      "Daw"
+    ],
+    "employeesText": "Daw",
+    "last_edited": "2026-12-29T03:10:00.000Z",
+    "url": "https://app.notion.com/p/445770a5c90b80789477e96dc20c1910"
+  },
+  {
     "id": "441770a5-c90b-80ad-a50a-d55ccc3d98b5",
     "title": "Office",
     "date": "2026-12-29",
@@ -67,14 +93,14 @@
     "id": "440770a5-c90b-8031-ac86-d0ea0065beb5",
     "title": "Lotus",
     "date": "2026-12-29",
-    "end": null,
+    "end": "2026-12-31",
     "note": "PLANT 2 Installation Service RFQ",
     "employees": [
       "Title",
       "LOVE"
     ],
     "employeesText": "Title, LOVE",
-    "last_edited": "2026-12-24T04:19:00.000Z",
+    "last_edited": "2026-12-28T11:01:00.000Z",
     "url": "https://app.notion.com/p/Lotus-440770a5c90b8031ac86d0ea0065beb5"
   },
   {
